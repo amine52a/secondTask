@@ -1,0 +1,75 @@
+.operation-node {
+  border-left: 3px solid #667eea;
+  padding: 15px;
+  margin: 15px 0;
+  background: #f9f9f9;
+  border-radius: 6px;
+}
+
+.operation-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.operation-calc {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+}
+
+.operator {
+  background: #667eea;
+  color: white;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 0.9rem;
+}
+
+.operand {
+  color: #764ba2;
+  font-size: 1.1rem;
+}
+
+.result {
+  color: #999;
+  font-size: 0.9rem;
+}
+
+.result-value {
+  color: #27ae60;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.author {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.btn-add-child {
+  padding: 6px 12px;
+  background: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin-bottom: 10px;
+}
+
+.btn-add-child:hover {
+  background: #229954;
+}
+
+.children {
+  margin-left: 20px;
+  margin-top: 15px;
+}

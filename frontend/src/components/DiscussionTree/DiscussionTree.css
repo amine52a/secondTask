@@ -1,0 +1,62 @@
+.discussion-tree {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 20px 0;
+}
+
+.root-number {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.root-number .label {
+  font-weight: bold;
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.root-number .value {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.root-number .author {
+  margin-left: auto;
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+.operations-container {
+  margin: 20px 0;
+}
+
+.no-operations {
+  text-align: center;
+  color: #999;
+  padding: 20px;
+}
+
+.btn-add-operation {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-add-operation:hover {
+  background: #5568d3;
+}
